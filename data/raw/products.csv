@@ -1,0 +1,61 @@
+product_id,product_name,category,unit_cost,unit_price,weight_kg
+P1000,Smartphone 1,Electronics,14046.36,23410.6,1.96
+P1001,Smartphone 2,Electronics,2938.73,4897.89,11.64
+P1002,Smartphone 3,Electronics,30118.74,50197.89,6.34
+P1003,Laptop 1,Electronics,16061.27,26768.78,4.46
+P1004,Laptop 2,Electronics,16908.06,28180.09,0.65
+P1005,Laptop 3,Electronics,22224.82,37041.37,9.72
+P1006,Headphones 1,Electronics,11591.94,19319.91,5.99
+P1007,Headphones 2,Electronics,2107.04,3511.73,6.29
+P1008,Headphones 3,Electronics,20089.53,33482.55,10.75
+P1009,Smartwatch 1,Electronics,21886.29,36477.15,3.97
+P1010,Smartwatch 2,Electronics,14542.57,24237.62,6.56
+P1011,Smartwatch 3,Electronics,5846.44,9744.07,2.46
+P1012,Tablet 1,Electronics,1093.83,1823.04,0.98
+P1013,Tablet 2,Electronics,13482.15,22470.25,0.86
+P1014,Tablet 3,Electronics,11815.48,19692.47,5.72
+P1015,T-Shirt 1,Apparel,1780.61,2967.68,5.98
+P1016,T-Shirt 2,Apparel,1163.49,1939.15,7.67
+P1017,T-Shirt 3,Apparel,1338.51,2230.85,9.09
+P1018,Jeans 1,Apparel,406.28,677.13,9.72
+P1019,Jeans 2,Apparel,2122.35,3537.26,6.52
+P1020,Jeans 3,Apparel,2175.56,3625.93,5.18
+P1021,Jacket 1,Apparel,2099.18,3498.63,2.74
+P1022,Jacket 2,Apparel,969.25,1615.41,8.47
+P1023,Jacket 3,Apparel,2339.05,3898.42,3.68
+P1024,Sneakers 1,Apparel,319.68,532.79,3.42
+P1025,Sneakers 2,Apparel,757.45,1262.42,2.98
+P1026,Sneakers 3,Apparel,1885.1,3141.83,7.62
+P1027,Dress 1,Apparel,1397.27,2328.79,2.32
+P1028,Dress 2,Apparel,1516.33,2527.21,2.8
+P1029,Dress 3,Apparel,616.63,1027.72,1.74
+P1030,Blender 1,Home & Kitchen,8358.39,13930.65,7.95
+P1031,Blender 2,Home & Kitchen,4992.62,8321.04,10.78
+P1032,Blender 3,Home & Kitchen,3368.53,5614.22,10.78
+P1033,Cookware Set 1,Home & Kitchen,5950.11,9916.85,10.79
+P1034,Cookware Set 2,Home & Kitchen,1344.54,2240.9,2.01
+P1035,Cookware Set 3,Home & Kitchen,6034.71,10057.85,2.92
+P1036,Vacuum Cleaner 1,Home & Kitchen,6014.87,10024.79,6.86
+P1037,Vacuum Cleaner 2,Home & Kitchen,2739.52,4565.87,4.78
+P1038,Vacuum Cleaner 3,Home & Kitchen,7251.79,12086.32,5.96
+P1039,Air Fryer 1,Home & Kitchen,2872.18,4786.97,2.21
+P1040,Air Fryer 2,Home & Kitchen,8274.64,13791.07,11.15
+P1041,Air Fryer 3,Home & Kitchen,8690.04,14483.4,4.68
+P1042,Bedding Set 1,Home & Kitchen,1924.08,3206.8,8.38
+P1043,Bedding Set 2,Home & Kitchen,5719.86,9533.1,6.27
+P1044,Bedding Set 3,Home & Kitchen,6418.57,10697.62,3.59
+P1045,Skincare Kit 1,Beauty,1928.22,3213.69,6.07
+P1046,Skincare Kit 2,Beauty,1695.67,2826.12,4.12
+P1047,Skincare Kit 3,Beauty,191.17,318.61,6.56
+P1048,Perfume 1,Beauty,193.95,323.25,4.39
+P1049,Perfume 2,Beauty,547.33,912.21,1.12
+P1050,Perfume 3,Beauty,1382.11,2303.52,11.71
+P1051,Hair Dryer 1,Beauty,656.25,1093.75,1.03
+P1052,Hair Dryer 2,Beauty,1498.03,2496.71,2.16
+P1053,Hair Dryer 3,Beauty,1534.9,2558.17,3.43
+P1054,Makeup Set 1,Beauty,1331.21,2218.68,3.05
+P1055,Makeup Set 2,Beauty,349.82,583.04,0.58
+P1056,Makeup Set 3,Beauty,313.71,522.85,5.73
+P1057,Trimmer 1,Beauty,1339.38,2232.31,0.64
+P1058,Trimmer 2,Beauty,1815.85,3026.42,2.04
+P1059,Trimmer 3,Beauty,1279.84,2133.06,6.95

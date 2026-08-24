@@ -1,0 +1,6 @@
+region,warehouse_id,daily_capacity_units,storage_capacity_units,forecast_peak_daily_units,forecast_avg_daily_units,peak_utilization_forecast_pct,avg_utilization_forecast_pct,capacity_risk_level
+North,WH-NOR,1889,51938,394.29999999999995,330.9714285714286,20.9,17.5,Low
+South,WH-SOU,1579,66144,620.0,522.1357142857142,39.3,33.1,Low
+East,WH-EAS,2156,75506,1010.8,855.157142857143,46.9,39.7,Low
+West,WH-WES,2491,80770,388.0,324.1714285714285,15.6,13.0,Low
+Central,WH-CEN,2391,43913,343.6,282.8,14.4,11.8,Low

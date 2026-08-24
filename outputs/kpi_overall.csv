@@ -1,0 +1,2 @@
+total_units_ordered,total_units_fulfilled,fulfillment_rate_pct,return_rate_pct,avg_fulfillment_days,p90_fulfillment_days,stockout_order_rate_pct,total_revenue,estimated_lost_revenue
+601835,592743,98.49,4.32,2.26,4.39,2.46,4552479498.1,73472016.51

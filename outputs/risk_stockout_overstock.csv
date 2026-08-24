@@ -1,0 +1,301 @@
+region,product_id,category,on_hand_units,reorder_point,safety_stock,lead_time_days,product_forecast_14d,expected_demand_during_leadtime,stockout_risk,overstock_risk,stockout_risk_level
+North,P1000,Electronics,360,87,53,5,69.7,24.9,False,False,Low
+North,P1001,Electronics,252,59,24,3,66.3,14.2,False,False,Low
+North,P1002,Electronics,232,49,33,2,67.8,9.7,False,False,Low
+North,P1003,Electronics,361,78,42,6,69.4,29.7,False,False,Low
+North,P1004,Electronics,742,153,76,5,67.9,24.3,False,True,Low
+North,P1005,Electronics,377,131,76,6,66.2,28.4,False,False,Low
+North,P1006,Electronics,94,31,14,8,65.8,37.6,False,False,Low
+North,P1007,Electronics,660,223,99,7,65.5,32.8,False,True,Low
+North,P1008,Electronics,214,66,35,3,66.3,14.2,False,False,Low
+North,P1009,Electronics,603,133,60,5,67.2,24.0,False,True,Low
+North,P1010,Electronics,96,23,15,11,65.4,51.4,False,False,Low
+North,P1011,Electronics,188,62,41,6,64.8,27.8,False,False,Low
+North,P1012,Electronics,279,92,63,8,65.3,37.3,False,False,Low
+North,P1013,Electronics,538,168,106,6,64.5,27.6,False,True,Low
+North,P1014,Electronics,489,159,86,9,66.3,42.6,False,True,Low
+North,P1015,Apparel,303,61,27,7,106.8,53.4,False,False,Low
+North,P1016,Apparel,651,136,67,5,109.0,38.9,False,False,Low
+North,P1017,Apparel,168,44,28,9,105.4,67.8,False,False,Low
+North,P1018,Apparel,338,116,80,3,110.3,23.6,False,False,Low
+North,P1019,Apparel,256,59,30,7,103.9,52.0,False,False,Low
+North,P1020,Apparel,284,83,37,9,105.0,67.5,False,False,Low
+North,P1021,Apparel,223,74,38,6,109.9,47.1,False,False,Low
+North,P1022,Apparel,483,105,59,11,103.9,81.6,False,False,Low
+North,P1023,Apparel,96,32,15,8,102.4,58.5,False,False,Low
+North,P1024,Apparel,541,174,96,3,104.0,22.3,False,False,Low
+North,P1025,Apparel,767,198,79,7,101.0,50.5,False,True,Low
+North,P1026,Apparel,492,125,50,11,107.2,84.2,False,False,Low
+North,P1027,Apparel,348,80,51,11,110.6,86.9,False,False,Low
+North,P1028,Apparel,199,48,23,5,105.9,37.8,False,False,Low
+North,P1029,Apparel,624,151,97,5,108.6,38.8,False,False,Low
+North,P1030,Home & Kitchen,429,143,95,9,51.6,33.2,False,True,Low
+North,P1031,Home & Kitchen,207,44,30,11,52.1,40.9,False,False,Low
+North,P1032,Home & Kitchen,124,28,15,9,53.0,34.1,False,False,Low
+North,P1033,Home & Kitchen,610,165,114,2,52.1,7.4,False,True,Low
+North,P1034,Home & Kitchen,622,171,83,6,54.0,23.1,False,True,Low
+North,P1035,Home & Kitchen,605,167,83,7,52.8,26.4,False,True,Low
+North,P1036,Home & Kitchen,746,185,77,10,54.0,38.6,False,True,Low
+North,P1037,Home & Kitchen,384,124,82,7,52.6,26.3,False,True,Low
+North,P1038,Home & Kitchen,630,149,69,4,54.7,15.6,False,True,Low
+North,P1039,Home & Kitchen,567,130,81,9,53.7,34.5,False,True,Low
+North,P1040,Home & Kitchen,708,247,156,11,52.8,41.5,False,True,Low
+North,P1041,Home & Kitchen,665,216,141,3,54.7,11.7,False,True,Low
+North,P1042,Home & Kitchen,537,160,92,2,56.2,8.0,False,True,Low
+North,P1043,Home & Kitchen,115,39,22,10,54.0,38.6,False,False,Low
+North,P1044,Home & Kitchen,264,85,58,6,52.9,22.7,False,False,Low
+North,P1045,Beauty,149,42,20,2,82.6,11.8,False,False,Low
+North,P1046,Beauty,427,125,56,2,82.7,11.8,False,False,Low
+North,P1047,Beauty,266,69,37,9,81.5,52.4,False,False,Low
+North,P1048,Beauty,532,135,88,4,83.2,23.8,False,False,Low
+North,P1049,Beauty,310,71,49,5,82.0,29.3,False,False,Low
+North,P1050,Beauty,634,213,103,7,86.0,43.0,False,True,Low
+North,P1051,Beauty,660,192,96,2,86.3,12.3,False,True,Low
+North,P1052,Beauty,295,98,43,11,82.1,64.5,False,False,Low
+North,P1053,Beauty,296,70,41,7,81.6,40.8,False,False,Low
+North,P1054,Beauty,252,67,35,11,79.0,62.1,False,False,Low
+North,P1055,Beauty,215,48,23,9,83.9,53.9,False,False,Low
+North,P1056,Beauty,467,133,80,10,81.8,58.4,False,False,Low
+North,P1057,Beauty,316,106,64,3,83.7,17.9,False,False,Low
+North,P1058,Beauty,61,18,9,5,82.1,29.3,False,False,Low
+North,P1059,Beauty,318,77,37,9,81.8,52.6,False,False,Low
+South,P1000,Electronics,237,69,31,9,101.5,65.2,False,False,Low
+South,P1001,Electronics,322,69,38,7,102.1,51.0,False,False,Low
+South,P1002,Electronics,187,48,22,5,105.9,37.8,False,False,Low
+South,P1003,Electronics,295,102,49,3,104.2,22.3,False,False,Low
+South,P1004,Electronics,471,107,55,3,107.8,23.1,False,False,Low
+South,P1005,Electronics,79,19,10,11,102.1,80.2,True,False,Medium
+South,P1006,Electronics,775,176,119,9,105.9,68.1,False,True,Low
+South,P1007,Electronics,669,209,145,3,104.6,22.4,False,False,Low
+South,P1008,Electronics,102,21,14,5,106.0,37.9,False,False,Low
+South,P1009,Electronics,571,179,100,10,101.2,72.3,False,False,Low
+South,P1010,Electronics,672,176,87,11,102.6,80.6,False,False,Low
+South,P1011,Electronics,259,81,56,5,105.4,37.6,False,False,Low
+South,P1012,Electronics,310,77,53,8,102.5,58.6,False,False,Low
+South,P1013,Electronics,444,137,62,11,105.9,83.2,False,False,Low
+South,P1014,Electronics,674,222,89,4,104.6,29.9,False,False,Low
+South,P1015,Apparel,735,207,106,4,162.8,46.5,False,False,Low
+South,P1016,Apparel,267,62,33,4,166.3,47.5,False,False,Low
+South,P1017,Apparel,773,228,148,7,164.2,82.1,False,False,Low
+South,P1018,Apparel,778,181,98,4,161.8,46.2,False,False,Low
+South,P1019,Apparel,179,61,37,5,167.3,59.8,False,False,Low
+South,P1020,Apparel,531,136,55,6,166.0,71.1,False,False,Low
+South,P1021,Apparel,141,28,14,3,166.2,35.6,False,False,Low
+South,P1022,Apparel,283,94,58,8,162.9,93.1,False,False,Low
+South,P1023,Apparel,615,153,62,7,159.2,79.6,False,False,Low
+South,P1024,Apparel,601,146,60,7,167.4,83.7,False,False,Low
+South,P1025,Apparel,588,163,112,5,162.3,58.0,False,False,Low
+South,P1026,Apparel,285,58,30,11,167.7,131.8,False,False,Low
+South,P1027,Apparel,385,122,51,8,161.2,92.1,False,False,Low
+South,P1028,Apparel,556,167,108,9,161.8,104.0,False,False,Low
+South,P1029,Apparel,664,165,85,10,169.2,120.9,False,False,Low
+South,P1030,Home & Kitchen,344,75,50,7,80.1,40.0,False,False,Low
+South,P1031,Home & Kitchen,196,41,18,2,81.3,11.6,False,False,Low
+South,P1032,Home & Kitchen,452,139,57,9,82.8,53.2,False,False,Low
+South,P1033,Home & Kitchen,297,81,45,11,81.4,64.0,False,False,Low
+South,P1034,Home & Kitchen,229,50,24,3,81.4,17.4,False,False,Low
+South,P1035,Home & Kitchen,439,140,72,7,84.6,42.3,False,False,Low
+South,P1036,Home & Kitchen,718,168,89,10,87.8,62.7,False,True,Low
+South,P1037,Home & Kitchen,280,70,30,11,80.7,63.4,False,False,Low
+South,P1038,Home & Kitchen,758,212,117,6,84.3,36.1,False,True,Low
+South,P1039,Home & Kitchen,406,121,52,6,81.4,34.9,False,False,Low
+South,P1040,Home & Kitchen,567,129,67,8,79.9,45.7,False,True,Low
+South,P1041,Home & Kitchen,517,143,62,3,81.8,17.5,False,False,Low
+South,P1042,Home & Kitchen,162,48,31,8,82.0,46.9,False,False,Low
+South,P1043,Home & Kitchen,243,75,35,3,85.3,18.3,False,False,Low
+South,P1044,Home & Kitchen,459,138,82,5,79.0,28.2,False,False,Low
+South,P1045,Beauty,313,82,41,3,137.6,29.5,False,False,Low
+South,P1046,Beauty,394,121,71,7,135.8,67.9,False,False,Low
+South,P1047,Beauty,727,210,136,8,132.3,75.6,False,False,Low
+South,P1048,Beauty,357,76,30,8,135.2,77.3,False,False,Low
+South,P1049,Beauty,439,138,88,10,135.7,96.9,False,False,Low
+South,P1050,Beauty,476,143,57,9,143.7,92.4,False,False,Low
+South,P1051,Beauty,251,74,37,11,136.6,107.3,False,False,Low
+South,P1052,Beauty,235,52,32,3,134.4,28.8,False,False,Low
+South,P1053,Beauty,273,68,43,9,143.4,92.2,False,False,Low
+South,P1054,Beauty,493,163,67,3,136.6,29.3,False,False,Low
+South,P1055,Beauty,143,42,18,3,135.8,29.1,False,False,Low
+South,P1056,Beauty,596,120,69,7,136.5,68.2,False,False,Low
+South,P1057,Beauty,534,125,53,5,132.9,47.5,False,False,Low
+South,P1058,Beauty,585,137,95,10,135.2,96.6,False,False,Low
+South,P1059,Beauty,645,205,130,9,135.8,87.3,False,False,Low
+East,P1000,Electronics,785,184,103,9,175.0,112.5,False,False,Low
+East,P1001,Electronics,675,217,124,7,171.8,85.9,False,False,Low
+East,P1002,Electronics,196,61,30,7,179.5,89.8,False,False,Low
+East,P1003,Electronics,663,226,115,10,171.0,122.1,False,False,Low
+East,P1004,Electronics,576,195,119,5,167.8,59.9,False,False,Low
+East,P1005,Electronics,315,95,55,5,173.0,61.8,False,False,Low
+East,P1006,Electronics,540,160,89,7,165.0,82.5,False,False,Low
+East,P1007,Electronics,653,185,127,3,167.7,35.9,False,False,Low
+East,P1008,Electronics,587,139,61,5,174.2,62.2,False,False,Low
+East,P1009,Electronics,786,166,107,10,171.9,122.8,False,False,Low
+East,P1010,Electronics,131,29,19,11,173.5,136.3,True,False,Medium
+East,P1011,Electronics,320,88,41,7,169.0,84.5,False,False,Low
+East,P1012,Electronics,179,58,24,3,170.2,36.5,False,False,Low
+East,P1013,Electronics,291,68,44,2,171.9,24.6,False,False,Low
+East,P1014,Electronics,524,140,67,2,170.5,24.4,False,False,Low
+East,P1015,Apparel,524,160,68,9,268.4,172.5,False,False,Low
+East,P1016,Apparel,287,96,66,4,265.8,75.9,False,False,Low
+East,P1017,Apparel,594,125,82,4,274.8,78.5,False,False,Low
+East,P1018,Apparel,212,52,21,2,278.6,39.8,False,False,Low
+East,P1019,Apparel,588,186,108,9,272.7,175.3,False,False,Low
+East,P1020,Apparel,281,97,44,3,271.7,58.2,False,False,Low
+East,P1021,Apparel,591,197,91,9,271.5,174.5,False,False,Low
+East,P1022,Apparel,209,62,41,3,268.7,57.6,False,False,Low
+East,P1023,Apparel,754,226,136,7,269.3,134.6,False,False,Low
+East,P1024,Apparel,598,194,77,10,273.6,195.4,False,False,Low
+East,P1025,Apparel,211,45,20,2,267.0,38.1,False,False,Low
+East,P1026,Apparel,240,74,32,7,267.7,133.8,False,False,Low
+East,P1027,Apparel,313,89,38,6,271.9,116.5,False,False,Low
+East,P1028,Apparel,385,121,50,9,271.2,174.3,False,False,Low
+East,P1029,Apparel,529,150,100,3,273.5,58.6,False,False,Low
+East,P1030,Home & Kitchen,613,206,125,6,136.4,58.5,False,False,Low
+East,P1031,Home & Kitchen,712,158,107,9,135.4,87.0,False,False,Low
+East,P1032,Home & Kitchen,495,160,91,10,137.7,98.4,False,False,Low
+East,P1033,Home & Kitchen,443,145,79,2,132.9,19.0,False,False,Low
+East,P1034,Home & Kitchen,460,119,75,2,134.7,19.2,False,False,Low
+East,P1035,Home & Kitchen,579,117,81,10,133.9,95.6,False,False,Low
+East,P1036,Home & Kitchen,603,145,85,9,136.8,87.9,False,False,Low
+East,P1037,Home & Kitchen,281,76,48,3,134.8,28.9,False,False,Low
+East,P1038,Home & Kitchen,785,188,77,2,135.9,19.4,False,False,Low
+East,P1039,Home & Kitchen,133,40,22,7,133.8,66.9,False,False,Low
+East,P1040,Home & Kitchen,370,121,74,10,131.3,93.8,False,False,Low
+East,P1041,Home & Kitchen,226,74,48,3,134.1,28.7,False,False,Low
+East,P1042,Home & Kitchen,248,73,50,5,130.7,46.7,False,False,Low
+East,P1043,Home & Kitchen,773,240,161,7,137.2,68.6,False,False,Low
+East,P1044,Home & Kitchen,779,220,108,8,134.9,77.1,False,False,Low
+East,P1045,Beauty,743,149,81,3,220.5,47.2,False,False,Low
+East,P1046,Beauty,226,48,26,6,222.3,95.3,False,False,Low
+East,P1047,Beauty,511,115,74,4,219.3,62.7,False,False,Low
+East,P1048,Beauty,771,214,127,4,216.9,62.0,False,False,Low
+East,P1049,Beauty,324,82,46,9,225.6,145.0,False,False,Low
+East,P1050,Beauty,316,72,30,5,224.5,80.2,False,False,Low
+East,P1051,Beauty,551,165,102,6,216.9,93.0,False,False,Low
+East,P1052,Beauty,391,89,58,2,222.0,31.7,False,False,Low
+East,P1053,Beauty,308,96,41,6,218.3,93.6,False,False,Low
+East,P1054,Beauty,229,59,24,8,223.5,127.7,False,False,Low
+East,P1055,Beauty,359,92,61,7,219.2,109.6,False,False,Low
+East,P1056,Beauty,649,147,68,11,220.5,173.2,False,False,Low
+East,P1057,Beauty,348,96,47,3,216.9,46.5,False,False,Low
+East,P1058,Beauty,332,108,45,2,222.4,31.8,False,False,Low
+East,P1059,Beauty,227,76,52,3,224.4,48.1,False,False,Low
+West,P1000,Electronics,646,200,120,2,66.9,9.6,False,True,Low
+West,P1001,Electronics,321,95,54,4,67.0,19.1,False,False,Low
+West,P1002,Electronics,462,146,89,3,66.7,14.3,False,True,Low
+West,P1003,Electronics,155,40,26,3,71.8,15.4,False,False,Low
+West,P1004,Electronics,604,151,80,5,65.0,23.2,False,True,Low
+West,P1005,Electronics,128,41,21,11,67.4,53.0,False,False,Low
+West,P1006,Electronics,322,84,56,4,67.1,19.2,False,False,Low
+West,P1007,Electronics,528,135,75,11,69.4,54.5,False,True,Low
+West,P1008,Electronics,301,88,56,8,65.8,37.6,False,False,Low
+West,P1009,Electronics,112,36,19,7,65.8,32.9,False,False,Low
+West,P1010,Electronics,716,182,104,5,60.5,21.6,False,True,Low
+West,P1011,Electronics,575,144,88,2,68.4,9.8,False,True,Low
+West,P1012,Electronics,273,66,32,7,71.2,35.6,False,False,Low
+West,P1013,Electronics,666,153,92,5,67.8,24.2,False,True,Low
+West,P1014,Electronics,706,220,88,5,65.1,23.2,False,True,Low
+West,P1015,Apparel,321,101,51,11,100.7,79.1,False,False,Low
+West,P1016,Apparel,207,71,34,9,99.8,64.2,False,False,Low
+West,P1017,Apparel,757,238,143,11,99.0,77.8,False,True,Low
+West,P1018,Apparel,114,29,16,11,99.8,78.4,False,False,Low
+West,P1019,Apparel,300,75,47,4,99.3,28.4,False,False,Low
+West,P1020,Apparel,318,68,42,6,101.7,43.6,False,False,Low
+West,P1021,Apparel,207,53,34,7,101.5,50.8,False,False,Low
+West,P1022,Apparel,489,158,89,11,96.8,76.1,False,False,Low
+West,P1023,Apparel,686,204,118,7,99.8,49.9,False,True,Low
+West,P1024,Apparel,311,96,41,4,97.7,27.9,False,False,Low
+West,P1025,Apparel,148,30,18,11,100.6,79.0,False,False,Low
+West,P1026,Apparel,284,92,41,3,89.7,19.2,False,False,Low
+West,P1027,Apparel,343,85,53,10,99.2,70.9,False,False,Low
+West,P1028,Apparel,54,12,7,11,102.6,80.6,True,False,High
+West,P1029,Apparel,352,73,31,9,98.9,63.6,False,False,Low
+West,P1030,Home & Kitchen,483,140,58,2,53.5,7.6,False,True,Low
+West,P1031,Home & Kitchen,486,128,85,3,53.4,11.4,False,True,Low
+West,P1032,Home & Kitchen,536,125,61,8,52.8,30.2,False,True,Low
+West,P1033,Home & Kitchen,675,215,120,9,53.1,34.1,False,True,Low
+West,P1034,Home & Kitchen,653,190,79,7,53.4,26.7,False,True,Low
+West,P1035,Home & Kitchen,728,254,157,7,53.9,27.0,False,True,Low
+West,P1036,Home & Kitchen,784,182,125,7,54.7,27.4,False,True,Low
+West,P1037,Home & Kitchen,598,141,78,11,52.6,41.3,False,True,Low
+West,P1038,Home & Kitchen,710,169,68,11,53.0,41.6,False,True,Low
+West,P1039,Home & Kitchen,336,82,56,2,53.5,7.6,False,False,Low
+West,P1040,Home & Kitchen,574,182,73,5,53.3,19.0,False,True,Low
+West,P1041,Home & Kitchen,518,162,97,7,51.8,25.9,False,True,Low
+West,P1042,Home & Kitchen,232,55,24,3,55.5,11.9,False,False,Low
+West,P1043,Home & Kitchen,226,64,41,2,52.4,7.5,False,False,Low
+West,P1044,Home & Kitchen,754,199,106,11,53.8,42.3,False,True,Low
+West,P1045,Beauty,780,208,132,9,85.7,55.1,False,True,Low
+West,P1046,Beauty,342,81,44,9,82.1,52.8,False,False,Low
+West,P1047,Beauty,167,42,26,4,83.6,23.9,False,False,Low
+West,P1048,Beauty,116,39,21,10,82.9,59.2,False,False,Low
+West,P1049,Beauty,539,153,97,8,83.6,47.8,False,False,Low
+West,P1050,Beauty,773,166,103,9,86.5,55.6,False,True,Low
+West,P1051,Beauty,457,144,97,2,80.5,11.5,False,False,Low
+West,P1052,Beauty,504,105,71,5,86.3,30.8,False,False,Low
+West,P1053,Beauty,732,217,124,4,83.8,23.9,False,True,Low
+West,P1054,Beauty,270,57,23,8,82.2,47.0,False,False,Low
+West,P1055,Beauty,296,99,53,7,83.2,41.6,False,False,Low
+West,P1056,Beauty,300,90,37,3,83.7,17.9,False,False,Low
+West,P1057,Beauty,170,56,39,5,83.2,29.7,False,False,Low
+West,P1058,Beauty,158,33,13,2,78.7,11.2,False,False,Low
+West,P1059,Beauty,409,91,60,4,78.7,22.5,False,False,Low
+Central,P1000,Electronics,280,82,37,10,60.4,43.1,False,False,Low
+Central,P1001,Electronics,497,112,76,11,59.2,46.5,False,True,Low
+Central,P1002,Electronics,375,89,46,5,60.3,21.5,False,False,Low
+Central,P1003,Electronics,159,44,26,5,57.4,20.5,False,False,Low
+Central,P1004,Electronics,267,88,50,6,54.7,23.4,False,False,Low
+Central,P1005,Electronics,496,107,50,2,58.6,8.4,False,True,Low
+Central,P1006,Electronics,295,92,39,10,55.6,39.7,False,False,Low
+Central,P1007,Electronics,486,129,72,6,55.2,23.7,False,True,Low
+Central,P1008,Electronics,761,237,137,10,56.6,40.4,False,True,Low
+Central,P1009,Electronics,586,160,67,2,57.8,8.3,False,True,Low
+Central,P1010,Electronics,692,141,96,9,55.9,35.9,False,True,Low
+Central,P1011,Electronics,384,86,40,9,58.4,37.5,False,False,Low
+Central,P1012,Electronics,586,156,75,8,59.8,34.2,False,True,Low
+Central,P1013,Electronics,778,266,153,7,56.2,28.1,False,True,Low
+Central,P1014,Electronics,61,16,8,7,58.2,29.1,False,False,Low
+Central,P1015,Apparel,614,207,90,5,90.4,32.3,False,True,Low
+Central,P1016,Apparel,284,85,56,6,86.9,37.2,False,False,Low
+Central,P1017,Apparel,286,83,48,8,87.2,49.8,False,False,Low
+Central,P1018,Apparel,483,162,78,6,85.2,36.5,False,False,Low
+Central,P1019,Apparel,522,162,67,7,90.9,45.4,False,False,Low
+Central,P1020,Apparel,174,43,22,7,88.7,44.4,False,False,Low
+Central,P1021,Apparel,500,123,59,10,85.9,61.4,False,False,Low
+Central,P1022,Apparel,692,154,67,9,86.6,55.7,False,True,Low
+Central,P1023,Apparel,444,153,66,6,88.4,37.9,False,False,Low
+Central,P1024,Apparel,545,182,125,10,88.1,62.9,False,False,Low
+Central,P1025,Apparel,360,100,61,2,87.0,12.4,False,False,Low
+Central,P1026,Apparel,133,36,23,7,86.9,43.4,False,False,Low
+Central,P1027,Apparel,337,93,42,4,88.1,25.2,False,False,Low
+Central,P1028,Apparel,289,58,32,3,93.3,20.0,False,False,Low
+Central,P1029,Apparel,675,137,62,7,85.2,42.6,False,True,Low
+Central,P1030,Home & Kitchen,117,36,20,8,47.9,27.4,False,False,Low
+Central,P1031,Home & Kitchen,110,36,19,10,50.7,36.2,False,False,Low
+Central,P1032,Home & Kitchen,333,86,36,2,49.1,7.0,False,True,Low
+Central,P1033,Home & Kitchen,242,56,32,5,49.8,17.8,False,False,Low
+Central,P1034,Home & Kitchen,230,56,35,10,48.7,34.8,False,False,Low
+Central,P1035,Home & Kitchen,701,160,100,3,48.3,10.4,False,True,Low
+Central,P1036,Home & Kitchen,772,215,110,5,47.8,17.1,False,True,Low
+Central,P1037,Home & Kitchen,381,77,42,5,46.1,16.5,False,True,Low
+Central,P1038,Home & Kitchen,666,197,101,7,47.1,23.6,False,True,Low
+Central,P1039,Home & Kitchen,214,65,37,10,48.2,34.4,False,False,Low
+Central,P1040,Home & Kitchen,625,204,120,6,48.4,20.7,False,True,Low
+Central,P1041,Home & Kitchen,647,163,70,3,45.7,9.8,False,True,Low
+Central,P1042,Home & Kitchen,414,90,49,10,46.3,33.1,False,True,Low
+Central,P1043,Home & Kitchen,382,129,59,11,46.7,36.7,False,True,Low
+Central,P1044,Home & Kitchen,767,206,84,4,50.4,14.4,False,True,Low
+Central,P1045,Beauty,666,150,84,8,67.4,38.5,False,True,Low
+Central,P1046,Beauty,124,35,19,8,69.9,39.9,False,False,Low
+Central,P1047,Beauty,584,126,52,6,71.3,30.6,False,True,Low
+Central,P1048,Beauty,605,153,73,5,70.0,25.0,False,True,Low
+Central,P1049,Beauty,510,127,52,4,73.8,21.1,False,True,Low
+Central,P1050,Beauty,530,169,104,11,73.7,57.9,False,True,Low
+Central,P1051,Beauty,169,55,35,6,71.3,30.6,False,False,Low
+Central,P1052,Beauty,430,131,86,5,69.1,24.7,False,False,Low
+Central,P1053,Beauty,597,188,122,7,70.1,35.0,False,True,Low
+Central,P1054,Beauty,740,169,68,10,68.5,48.9,False,True,Low
+Central,P1055,Beauty,205,70,42,8,68.8,39.3,False,False,Low
+Central,P1056,Beauty,593,175,75,6,69.6,29.8,False,True,Low
+Central,P1057,Beauty,463,110,46,6,70.3,30.1,False,False,Low
+Central,P1058,Beauty,121,40,19,11,72.5,57.0,False,False,Low
+Central,P1059,Beauty,601,158,75,8,68.7,39.3,False,True,Low

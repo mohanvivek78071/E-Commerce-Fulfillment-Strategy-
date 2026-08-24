@@ -1,0 +1,6 @@
+region,recent_avg_fulfillment_days,prior_avg_fulfillment_days,pct_change,fulfillment_risk_level
+Central,2.26,2.24,1.0,Low
+East,2.21,2.27,-2.6,Low
+North,2.22,2.27,-2.2,Low
+South,2.22,2.27,-2.1,Low
+West,2.32,2.27,2.1,Low

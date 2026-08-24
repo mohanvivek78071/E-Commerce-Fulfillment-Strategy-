@@ -1,0 +1,281 @@
+date,category,region,predicted_units
+2024-12-31,Apparel,Central,89.1
+2024-12-31,Apparel,East,269.8
+2024-12-31,Apparel,North,104.3
+2024-12-31,Apparel,South,166.7
+2024-12-31,Apparel,West,100.5
+2024-12-31,Beauty,Central,77.8
+2024-12-31,Beauty,East,218.1
+2024-12-31,Beauty,North,85.4
+2024-12-31,Beauty,South,131.8
+2024-12-31,Beauty,West,83.5
+2024-12-31,Electronics,Central,57.6
+2024-12-31,Electronics,East,169.0
+2024-12-31,Electronics,North,71.7
+2024-12-31,Electronics,South,107.0
+2024-12-31,Electronics,West,73.0
+2024-12-31,Home & Kitchen,Central,43.8
+2024-12-31,Home & Kitchen,East,129.3
+2024-12-31,Home & Kitchen,North,52.2
+2024-12-31,Home & Kitchen,South,80.0
+2024-12-31,Home & Kitchen,West,53.4
+2025-01-01,Apparel,Central,90.8
+2025-01-01,Apparel,East,276.7
+2025-01-01,Apparel,North,105.4
+2025-01-01,Apparel,South,165.5
+2025-01-01,Apparel,West,100.4
+2025-01-01,Beauty,Central,71.8
+2025-01-01,Beauty,East,221.1
+2025-01-01,Beauty,North,82.4
+2025-01-01,Beauty,South,138.0
+2025-01-01,Beauty,West,81.8
+2025-01-01,Electronics,Central,56.7
+2025-01-01,Electronics,East,164.9
+2025-01-01,Electronics,North,68.6
+2025-01-01,Electronics,South,106.7
+2025-01-01,Electronics,West,70.5
+2025-01-01,Home & Kitchen,Central,47.6
+2025-01-01,Home & Kitchen,East,134.8
+2025-01-01,Home & Kitchen,North,52.2
+2025-01-01,Home & Kitchen,South,82.0
+2025-01-01,Home & Kitchen,West,53.1
+2025-01-02,Apparel,Central,88.4
+2025-01-02,Apparel,East,270.9
+2025-01-02,Apparel,North,99.5
+2025-01-02,Apparel,South,162.8
+2025-01-02,Apparel,West,97.6
+2025-01-02,Beauty,Central,71.8
+2025-01-02,Beauty,East,222.9
+2025-01-02,Beauty,North,82.1
+2025-01-02,Beauty,South,137.3
+2025-01-02,Beauty,West,81.6
+2025-01-02,Electronics,Central,56.8
+2025-01-02,Electronics,East,168.3
+2025-01-02,Electronics,North,68.8
+2025-01-02,Electronics,South,112.5
+2025-01-02,Electronics,West,71.1
+2025-01-02,Home & Kitchen,Central,48.2
+2025-01-02,Home & Kitchen,East,136.3
+2025-01-02,Home & Kitchen,North,52.6
+2025-01-02,Home & Kitchen,South,80.1
+2025-01-02,Home & Kitchen,West,53.1
+2025-01-03,Apparel,Central,89.0
+2025-01-03,Apparel,East,273.5
+2025-01-03,Apparel,North,100.2
+2025-01-03,Apparel,South,164.9
+2025-01-03,Apparel,West,98.0
+2025-01-03,Beauty,Central,71.3
+2025-01-03,Beauty,East,220.1
+2025-01-03,Beauty,North,81.6
+2025-01-03,Beauty,South,136.6
+2025-01-03,Beauty,West,82.3
+2025-01-03,Electronics,Central,56.8
+2025-01-03,Electronics,East,167.5
+2025-01-03,Electronics,North,67.2
+2025-01-03,Electronics,South,108.5
+2025-01-03,Electronics,West,69.8
+2025-01-03,Home & Kitchen,Central,48.8
+2025-01-03,Home & Kitchen,East,135.0
+2025-01-03,Home & Kitchen,North,53.7
+2025-01-03,Home & Kitchen,South,80.9
+2025-01-03,Home & Kitchen,West,53.3
+2025-01-04,Apparel,Central,115.2
+2025-01-04,Apparel,East,326.8
+2025-01-04,Apparel,North,130.2
+2025-01-04,Apparel,South,202.6
+2025-01-04,Apparel,West,126.4
+2025-01-04,Beauty,Central,92.5
+2025-01-04,Beauty,East,270.3
+2025-01-04,Beauty,North,103.7
+2025-01-04,Beauty,South,172.4
+2025-01-04,Beauty,West,105.7
+2025-01-04,Electronics,Central,76.3
+2025-01-04,Electronics,East,224.9
+2025-01-04,Electronics,North,87.4
+2025-01-04,Electronics,South,136.1
+2025-01-04,Electronics,West,89.2
+2025-01-04,Home & Kitchen,Central,59.6
+2025-01-04,Home & Kitchen,East,165.9
+2025-01-04,Home & Kitchen,North,67.4
+2025-01-04,Home & Kitchen,South,102.0
+2025-01-04,Home & Kitchen,West,66.7
+2025-01-05,Apparel,Central,113.8
+2025-01-05,Apparel,East,334.4
+2025-01-05,Apparel,North,137.7
+2025-01-05,Apparel,South,207.9
+2025-01-05,Apparel,West,125.2
+2025-01-05,Beauty,Central,89.7
+2025-01-05,Beauty,East,287.0
+2025-01-05,Beauty,North,104.0
+2025-01-05,Beauty,South,172.3
+2025-01-05,Beauty,West,104.3
+2025-01-05,Electronics,Central,77.9
+2025-01-05,Electronics,East,225.2
+2025-01-05,Electronics,North,85.0
+2025-01-05,Electronics,South,137.9
+2025-01-05,Electronics,West,85.8
+2025-01-05,Home & Kitchen,Central,59.9
+2025-01-05,Home & Kitchen,East,164.2
+2025-01-05,Home & Kitchen,North,67.6
+2025-01-05,Home & Kitchen,South,101.9
+2025-01-05,Home & Kitchen,West,66.5
+2025-01-06,Apparel,Central,86.7
+2025-01-06,Apparel,East,276.1
+2025-01-06,Apparel,North,105.4
+2025-01-06,Apparel,South,156.1
+2025-01-06,Apparel,West,99.2
+2025-01-06,Beauty,Central,71.0
+2025-01-06,Beauty,East,221.9
+2025-01-06,Beauty,North,85.2
+2025-01-06,Beauty,South,138.0
+2025-01-06,Beauty,West,84.8
+2025-01-06,Electronics,Central,56.8
+2025-01-06,Electronics,East,178.7
+2025-01-06,Electronics,North,63.2
+2025-01-06,Electronics,South,99.3
+2025-01-06,Electronics,West,62.6
+2025-01-06,Home & Kitchen,Central,49.0
+2025-01-06,Home & Kitchen,East,136.6
+2025-01-06,Home & Kitchen,North,54.0
+2025-01-06,Home & Kitchen,South,82.4
+2025-01-06,Home & Kitchen,West,52.3
+2025-01-07,Apparel,Central,86.4
+2025-01-07,Apparel,East,274.7
+2025-01-07,Apparel,North,108.3
+2025-01-07,Apparel,South,163.4
+2025-01-07,Apparel,West,100.4
+2025-01-07,Beauty,Central,66.9
+2025-01-07,Beauty,East,218.7
+2025-01-07,Beauty,North,81.6
+2025-01-07,Beauty,South,135.6
+2025-01-07,Beauty,West,82.0
+2025-01-07,Electronics,Central,56.4
+2025-01-07,Electronics,East,170.2
+2025-01-07,Electronics,North,62.7
+2025-01-07,Electronics,South,97.4
+2025-01-07,Electronics,West,62.7
+2025-01-07,Home & Kitchen,Central,48.4
+2025-01-07,Home & Kitchen,East,134.2
+2025-01-07,Home & Kitchen,North,53.2
+2025-01-07,Home & Kitchen,South,82.5
+2025-01-07,Home & Kitchen,West,53.2
+2025-01-08,Apparel,Central,86.1
+2025-01-08,Apparel,East,272.6
+2025-01-08,Apparel,North,107.3
+2025-01-08,Apparel,South,163.2
+2025-01-08,Apparel,West,96.3
+2025-01-08,Beauty,Central,69.4
+2025-01-08,Beauty,East,218.6
+2025-01-08,Beauty,North,81.2
+2025-01-08,Beauty,South,137.4
+2025-01-08,Beauty,West,81.7
+2025-01-08,Electronics,Central,56.4
+2025-01-08,Electronics,East,169.7
+2025-01-08,Electronics,North,62.9
+2025-01-08,Electronics,South,97.8
+2025-01-08,Electronics,West,63.4
+2025-01-08,Home & Kitchen,Central,48.7
+2025-01-08,Home & Kitchen,East,135.6
+2025-01-08,Home & Kitchen,North,53.2
+2025-01-08,Home & Kitchen,South,82.6
+2025-01-08,Home & Kitchen,West,53.5
+2025-01-09,Apparel,Central,85.8
+2025-01-09,Apparel,East,272.6
+2025-01-09,Apparel,North,109.0
+2025-01-09,Apparel,South,164.9
+2025-01-09,Apparel,West,95.3
+2025-01-09,Beauty,Central,66.8
+2025-01-09,Beauty,East,214.1
+2025-01-09,Beauty,North,81.7
+2025-01-09,Beauty,South,136.4
+2025-01-09,Beauty,West,82.4
+2025-01-09,Electronics,Central,56.4
+2025-01-09,Electronics,East,169.5
+2025-01-09,Electronics,North,63.6
+2025-01-09,Electronics,South,98.2
+2025-01-09,Electronics,West,63.3
+2025-01-09,Home & Kitchen,Central,48.7
+2025-01-09,Home & Kitchen,East,135.1
+2025-01-09,Home & Kitchen,North,53.7
+2025-01-09,Home & Kitchen,South,83.3
+2025-01-09,Home & Kitchen,West,53.1
+2025-01-10,Apparel,Central,88.4
+2025-01-10,Apparel,East,273.9
+2025-01-10,Apparel,North,108.2
+2025-01-10,Apparel,South,165.8
+2025-01-10,Apparel,West,99.5
+2025-01-10,Beauty,Central,66.0
+2025-01-10,Beauty,East,216.9
+2025-01-10,Beauty,North,82.0
+2025-01-10,Beauty,South,137.2
+2025-01-10,Beauty,West,82.0
+2025-01-10,Electronics,Central,56.4
+2025-01-10,Electronics,East,171.3
+2025-01-10,Electronics,North,64.2
+2025-01-10,Electronics,South,97.9
+2025-01-10,Electronics,West,63.8
+2025-01-10,Home & Kitchen,Central,48.8
+2025-01-10,Home & Kitchen,East,134.2
+2025-01-10,Home & Kitchen,North,53.6
+2025-01-10,Home & Kitchen,South,83.2
+2025-01-10,Home & Kitchen,West,53.0
+2025-01-11,Apparel,Central,106.9
+2025-01-11,Apparel,East,333.3
+2025-01-11,Apparel,North,135.6
+2025-01-11,Apparel,South,210.8
+2025-01-11,Apparel,West,126.3
+2025-01-11,Beauty,Central,87.2
+2025-01-11,Beauty,East,272.3
+2025-01-11,Beauty,North,103.0
+2025-01-11,Beauty,South,167.0
+2025-01-11,Beauty,West,105.3
+2025-01-11,Electronics,Central,71.1
+2025-01-11,Electronics,East,212.2
+2025-01-11,Electronics,North,81.6
+2025-01-11,Electronics,South,131.4
+2025-01-11,Electronics,West,80.1
+2025-01-11,Home & Kitchen,Central,59.0
+2025-01-11,Home & Kitchen,East,168.9
+2025-01-11,Home & Kitchen,North,67.4
+2025-01-11,Home & Kitchen,South,104.9
+2025-01-11,Home & Kitchen,West,69.1
+2025-01-12,Apparel,Central,104.0
+2025-01-12,Apparel,East,336.0
+2025-01-12,Apparel,North,137.2
+2025-01-12,Apparel,South,209.8
+2025-01-12,Apparel,West,124.7
+2025-01-12,Beauty,Central,88.5
+2025-01-12,Beauty,East,286.3
+2025-01-12,Beauty,North,102.3
+2025-01-12,Beauty,South,170.6
+2025-01-12,Beauty,West,103.8
+2025-01-12,Electronics,Central,72.7
+2025-01-12,Electronics,East,211.1
+2025-01-12,Electronics,North,85.7
+2025-01-12,Electronics,South,134.3
+2025-01-12,Electronics,West,86.2
+2025-01-12,Home & Kitchen,Central,61.1
+2025-01-12,Home & Kitchen,East,173.9
+2025-01-12,Home & Kitchen,North,67.4
+2025-01-12,Home & Kitchen,South,103.7
+2025-01-12,Home & Kitchen,West,68.1
+2025-01-13,Apparel,Central,88.1
+2025-01-13,Apparel,East,275.1
+2025-01-13,Apparel,North,105.4
+2025-01-13,Apparel,South,162.0
+2025-01-13,Apparel,West,97.2
+2025-01-13,Beauty,Central,64.3
+2025-01-13,Beauty,East,225.0
+2025-01-13,Beauty,North,84.0
+2025-01-13,Beauty,South,136.9
+2025-01-13,Beauty,West,83.4
+2025-01-13,Electronics,Central,56.0
+2025-01-13,Electronics,East,169.4
+2025-01-13,Electronics,North,65.8
+2025-01-13,Electronics,South,97.2
+2025-01-13,Electronics,West,64.6
+2025-01-13,Home & Kitchen,Central,49.6
+2025-01-13,Home & Kitchen,East,136.6
+2025-01-13,Home & Kitchen,North,53.1
+2025-01-13,Home & Kitchen,South,84.3
+2025-01-13,Home & Kitchen,West,52.3

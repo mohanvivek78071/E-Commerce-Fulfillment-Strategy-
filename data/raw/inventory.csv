@@ -1,0 +1,301 @@
+region,product_id,category,on_hand_units,reorder_point,safety_stock,lead_time_days
+North,P1000,Electronics,360,87,53,5
+North,P1001,Electronics,252,59,24,3
+North,P1002,Electronics,232,49,33,2
+North,P1003,Electronics,361,78,42,6
+North,P1004,Electronics,742,153,76,5
+North,P1005,Electronics,377,131,76,6
+North,P1006,Electronics,94,31,14,8
+North,P1007,Electronics,660,223,99,7
+North,P1008,Electronics,214,66,35,3
+North,P1009,Electronics,603,133,60,5
+North,P1010,Electronics,96,23,15,11
+North,P1011,Electronics,188,62,41,6
+North,P1012,Electronics,279,92,63,8
+North,P1013,Electronics,538,168,106,6
+North,P1014,Electronics,489,159,86,9
+North,P1015,Apparel,303,61,27,7
+North,P1016,Apparel,651,136,67,5
+North,P1017,Apparel,168,44,28,9
+North,P1018,Apparel,338,116,80,3
+North,P1019,Apparel,256,59,30,7
+North,P1020,Apparel,284,83,37,9
+North,P1021,Apparel,223,74,38,6
+North,P1022,Apparel,483,105,59,11
+North,P1023,Apparel,96,32,15,8
+North,P1024,Apparel,541,174,96,3
+North,P1025,Apparel,767,198,79,7
+North,P1026,Apparel,492,125,50,11
+North,P1027,Apparel,348,80,51,11
+North,P1028,Apparel,199,48,23,5
+North,P1029,Apparel,624,151,97,5
+North,P1030,Home & Kitchen,429,143,95,9
+North,P1031,Home & Kitchen,207,44,30,11
+North,P1032,Home & Kitchen,124,28,15,9
+North,P1033,Home & Kitchen,610,165,114,2
+North,P1034,Home & Kitchen,622,171,83,6
+North,P1035,Home & Kitchen,605,167,83,7
+North,P1036,Home & Kitchen,746,185,77,10
+North,P1037,Home & Kitchen,384,124,82,7
+North,P1038,Home & Kitchen,630,149,69,4
+North,P1039,Home & Kitchen,567,130,81,9
+North,P1040,Home & Kitchen,708,247,156,11
+North,P1041,Home & Kitchen,665,216,141,3
+North,P1042,Home & Kitchen,537,160,92,2
+North,P1043,Home & Kitchen,115,39,22,10
+North,P1044,Home & Kitchen,264,85,58,6
+North,P1045,Beauty,149,42,20,2
+North,P1046,Beauty,427,125,56,2
+North,P1047,Beauty,266,69,37,9
+North,P1048,Beauty,532,135,88,4
+North,P1049,Beauty,310,71,49,5
+North,P1050,Beauty,634,213,103,7
+North,P1051,Beauty,660,192,96,2
+North,P1052,Beauty,295,98,43,11
+North,P1053,Beauty,296,70,41,7
+North,P1054,Beauty,252,67,35,11
+North,P1055,Beauty,215,48,23,9
+North,P1056,Beauty,467,133,80,10
+North,P1057,Beauty,316,106,64,3
+North,P1058,Beauty,61,18,9,5
+North,P1059,Beauty,318,77,37,9
+South,P1000,Electronics,237,69,31,9
+South,P1001,Electronics,322,69,38,7
+South,P1002,Electronics,187,48,22,5
+South,P1003,Electronics,295,102,49,3
+South,P1004,Electronics,471,107,55,3
+South,P1005,Electronics,79,19,10,11
+South,P1006,Electronics,775,176,119,9
+South,P1007,Electronics,669,209,145,3
+South,P1008,Electronics,102,21,14,5
+South,P1009,Electronics,571,179,100,10
+South,P1010,Electronics,672,176,87,11
+South,P1011,Electronics,259,81,56,5
+South,P1012,Electronics,310,77,53,8
+South,P1013,Electronics,444,137,62,11
+South,P1014,Electronics,674,222,89,4
+South,P1015,Apparel,735,207,106,4
+South,P1016,Apparel,267,62,33,4
+South,P1017,Apparel,773,228,148,7
+South,P1018,Apparel,778,181,98,4
+South,P1019,Apparel,179,61,37,5
+South,P1020,Apparel,531,136,55,6
+South,P1021,Apparel,141,28,14,3
+South,P1022,Apparel,283,94,58,8
+South,P1023,Apparel,615,153,62,7
+South,P1024,Apparel,601,146,60,7
+South,P1025,Apparel,588,163,112,5
+South,P1026,Apparel,285,58,30,11
+South,P1027,Apparel,385,122,51,8
+South,P1028,Apparel,556,167,108,9
+South,P1029,Apparel,664,165,85,10
+South,P1030,Home & Kitchen,344,75,50,7
+South,P1031,Home & Kitchen,196,41,18,2
+South,P1032,Home & Kitchen,452,139,57,9
+South,P1033,Home & Kitchen,297,81,45,11
+South,P1034,Home & Kitchen,229,50,24,3
+South,P1035,Home & Kitchen,439,140,72,7
+South,P1036,Home & Kitchen,718,168,89,10
+South,P1037,Home & Kitchen,280,70,30,11
+South,P1038,Home & Kitchen,758,212,117,6
+South,P1039,Home & Kitchen,406,121,52,6
+South,P1040,Home & Kitchen,567,129,67,8
+South,P1041,Home & Kitchen,517,143,62,3
+South,P1042,Home & Kitchen,162,48,31,8
+South,P1043,Home & Kitchen,243,75,35,3
+South,P1044,Home & Kitchen,459,138,82,5
+South,P1045,Beauty,313,82,41,3
+South,P1046,Beauty,394,121,71,7
+South,P1047,Beauty,727,210,136,8
+South,P1048,Beauty,357,76,30,8
+South,P1049,Beauty,439,138,88,10
+South,P1050,Beauty,476,143,57,9
+South,P1051,Beauty,251,74,37,11
+South,P1052,Beauty,235,52,32,3
+South,P1053,Beauty,273,68,43,9
+South,P1054,Beauty,493,163,67,3
+South,P1055,Beauty,143,42,18,3
+South,P1056,Beauty,596,120,69,7
+South,P1057,Beauty,534,125,53,5
+South,P1058,Beauty,585,137,95,10
+South,P1059,Beauty,645,205,130,9
+East,P1000,Electronics,785,184,103,9
+East,P1001,Electronics,675,217,124,7
+East,P1002,Electronics,196,61,30,7
+East,P1003,Electronics,663,226,115,10
+East,P1004,Electronics,576,195,119,5
+East,P1005,Electronics,315,95,55,5
+East,P1006,Electronics,540,160,89,7
+East,P1007,Electronics,653,185,127,3
+East,P1008,Electronics,587,139,61,5
+East,P1009,Electronics,786,166,107,10
+East,P1010,Electronics,131,29,19,11
+East,P1011,Electronics,320,88,41,7
+East,P1012,Electronics,179,58,24,3
+East,P1013,Electronics,291,68,44,2
+East,P1014,Electronics,524,140,67,2
+East,P1015,Apparel,524,160,68,9
+East,P1016,Apparel,287,96,66,4
+East,P1017,Apparel,594,125,82,4
+East,P1018,Apparel,212,52,21,2
+East,P1019,Apparel,588,186,108,9
+East,P1020,Apparel,281,97,44,3
+East,P1021,Apparel,591,197,91,9
+East,P1022,Apparel,209,62,41,3
+East,P1023,Apparel,754,226,136,7
+East,P1024,Apparel,598,194,77,10
+East,P1025,Apparel,211,45,20,2
+East,P1026,Apparel,240,74,32,7
+East,P1027,Apparel,313,89,38,6
+East,P1028,Apparel,385,121,50,9
+East,P1029,Apparel,529,150,100,3
+East,P1030,Home & Kitchen,613,206,125,6
+East,P1031,Home & Kitchen,712,158,107,9
+East,P1032,Home & Kitchen,495,160,91,10
+East,P1033,Home & Kitchen,443,145,79,2
+East,P1034,Home & Kitchen,460,119,75,2
+East,P1035,Home & Kitchen,579,117,81,10
+East,P1036,Home & Kitchen,603,145,85,9
+East,P1037,Home & Kitchen,281,76,48,3
+East,P1038,Home & Kitchen,785,188,77,2
+East,P1039,Home & Kitchen,133,40,22,7
+East,P1040,Home & Kitchen,370,121,74,10
+East,P1041,Home & Kitchen,226,74,48,3
+East,P1042,Home & Kitchen,248,73,50,5
+East,P1043,Home & Kitchen,773,240,161,7
+East,P1044,Home & Kitchen,779,220,108,8
+East,P1045,Beauty,743,149,81,3
+East,P1046,Beauty,226,48,26,6
+East,P1047,Beauty,511,115,74,4
+East,P1048,Beauty,771,214,127,4
+East,P1049,Beauty,324,82,46,9
+East,P1050,Beauty,316,72,30,5
+East,P1051,Beauty,551,165,102,6
+East,P1052,Beauty,391,89,58,2
+East,P1053,Beauty,308,96,41,6
+East,P1054,Beauty,229,59,24,8
+East,P1055,Beauty,359,92,61,7
+East,P1056,Beauty,649,147,68,11
+East,P1057,Beauty,348,96,47,3
+East,P1058,Beauty,332,108,45,2
+East,P1059,Beauty,227,76,52,3
+West,P1000,Electronics,646,200,120,2
+West,P1001,Electronics,321,95,54,4
+West,P1002,Electronics,462,146,89,3
+West,P1003,Electronics,155,40,26,3
+West,P1004,Electronics,604,151,80,5
+West,P1005,Electronics,128,41,21,11
+West,P1006,Electronics,322,84,56,4
+West,P1007,Electronics,528,135,75,11
+West,P1008,Electronics,301,88,56,8
+West,P1009,Electronics,112,36,19,7
+West,P1010,Electronics,716,182,104,5
+West,P1011,Electronics,575,144,88,2
+West,P1012,Electronics,273,66,32,7
+West,P1013,Electronics,666,153,92,5
+West,P1014,Electronics,706,220,88,5
+West,P1015,Apparel,321,101,51,11
+West,P1016,Apparel,207,71,34,9
+West,P1017,Apparel,757,238,143,11
+West,P1018,Apparel,114,29,16,11
+West,P1019,Apparel,300,75,47,4
+West,P1020,Apparel,318,68,42,6
+West,P1021,Apparel,207,53,34,7
+West,P1022,Apparel,489,158,89,11
+West,P1023,Apparel,686,204,118,7
+West,P1024,Apparel,311,96,41,4
+West,P1025,Apparel,148,30,18,11
+West,P1026,Apparel,284,92,41,3
+West,P1027,Apparel,343,85,53,10
+West,P1028,Apparel,54,12,7,11
+West,P1029,Apparel,352,73,31,9
+West,P1030,Home & Kitchen,483,140,58,2
+West,P1031,Home & Kitchen,486,128,85,3
+West,P1032,Home & Kitchen,536,125,61,8
+West,P1033,Home & Kitchen,675,215,120,9
+West,P1034,Home & Kitchen,653,190,79,7
+West,P1035,Home & Kitchen,728,254,157,7
+West,P1036,Home & Kitchen,784,182,125,7
+West,P1037,Home & Kitchen,598,141,78,11
+West,P1038,Home & Kitchen,710,169,68,11
+West,P1039,Home & Kitchen,336,82,56,2
+West,P1040,Home & Kitchen,574,182,73,5
+West,P1041,Home & Kitchen,518,162,97,7
+West,P1042,Home & Kitchen,232,55,24,3
+West,P1043,Home & Kitchen,226,64,41,2
+West,P1044,Home & Kitchen,754,199,106,11
+West,P1045,Beauty,780,208,132,9
+West,P1046,Beauty,342,81,44,9
+West,P1047,Beauty,167,42,26,4
+West,P1048,Beauty,116,39,21,10
+West,P1049,Beauty,539,153,97,8
+West,P1050,Beauty,773,166,103,9
+West,P1051,Beauty,457,144,97,2
+West,P1052,Beauty,504,105,71,5
+West,P1053,Beauty,732,217,124,4
+West,P1054,Beauty,270,57,23,8
+West,P1055,Beauty,296,99,53,7
+West,P1056,Beauty,300,90,37,3
+West,P1057,Beauty,170,56,39,5
+West,P1058,Beauty,158,33,13,2
+West,P1059,Beauty,409,91,60,4
+Central,P1000,Electronics,280,82,37,10
+Central,P1001,Electronics,497,112,76,11
+Central,P1002,Electronics,375,89,46,5
+Central,P1003,Electronics,159,44,26,5
+Central,P1004,Electronics,267,88,50,6
+Central,P1005,Electronics,496,107,50,2
+Central,P1006,Electronics,295,92,39,10
+Central,P1007,Electronics,486,129,72,6
+Central,P1008,Electronics,761,237,137,10
+Central,P1009,Electronics,586,160,67,2
+Central,P1010,Electronics,692,141,96,9
+Central,P1011,Electronics,384,86,40,9
+Central,P1012,Electronics,586,156,75,8
+Central,P1013,Electronics,778,266,153,7
+Central,P1014,Electronics,61,16,8,7
+Central,P1015,Apparel,614,207,90,5
+Central,P1016,Apparel,284,85,56,6
+Central,P1017,Apparel,286,83,48,8
+Central,P1018,Apparel,483,162,78,6
+Central,P1019,Apparel,522,162,67,7
+Central,P1020,Apparel,174,43,22,7
+Central,P1021,Apparel,500,123,59,10
+Central,P1022,Apparel,692,154,67,9
+Central,P1023,Apparel,444,153,66,6
+Central,P1024,Apparel,545,182,125,10
+Central,P1025,Apparel,360,100,61,2
+Central,P1026,Apparel,133,36,23,7
+Central,P1027,Apparel,337,93,42,4
+Central,P1028,Apparel,289,58,32,3
+Central,P1029,Apparel,675,137,62,7
+Central,P1030,Home & Kitchen,117,36,20,8
+Central,P1031,Home & Kitchen,110,36,19,10
+Central,P1032,Home & Kitchen,333,86,36,2
+Central,P1033,Home & Kitchen,242,56,32,5
+Central,P1034,Home & Kitchen,230,56,35,10
+Central,P1035,Home & Kitchen,701,160,100,3
+Central,P1036,Home & Kitchen,772,215,110,5
+Central,P1037,Home & Kitchen,381,77,42,5
+Central,P1038,Home & Kitchen,666,197,101,7
+Central,P1039,Home & Kitchen,214,65,37,10
+Central,P1040,Home & Kitchen,625,204,120,6
+Central,P1041,Home & Kitchen,647,163,70,3
+Central,P1042,Home & Kitchen,414,90,49,10
+Central,P1043,Home & Kitchen,382,129,59,11
+Central,P1044,Home & Kitchen,767,206,84,4
+Central,P1045,Beauty,666,150,84,8
+Central,P1046,Beauty,124,35,19,8
+Central,P1047,Beauty,584,126,52,6
+Central,P1048,Beauty,605,153,73,5
+Central,P1049,Beauty,510,127,52,4
+Central,P1050,Beauty,530,169,104,11
+Central,P1051,Beauty,169,55,35,6
+Central,P1052,Beauty,430,131,86,5
+Central,P1053,Beauty,597,188,122,7
+Central,P1054,Beauty,740,169,68,10
+Central,P1055,Beauty,205,70,42,8
+Central,P1056,Beauty,593,175,75,6
+Central,P1057,Beauty,463,110,46,6
+Central,P1058,Beauty,121,40,19,11
+Central,P1059,Beauty,601,158,75,8

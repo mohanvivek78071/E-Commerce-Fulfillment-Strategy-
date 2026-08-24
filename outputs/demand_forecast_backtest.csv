@@ -1,0 +1,281 @@
+date,category,region,actual_units,predicted_units,on_promotion
+2024-12-17,Apparel,Central,95,87.7,0
+2024-12-18,Apparel,Central,89,86.9,0
+2024-12-19,Apparel,Central,76,88.8,0
+2024-12-20,Apparel,Central,91,88.1,0
+2024-12-21,Apparel,Central,112,106.9,0
+2024-12-22,Apparel,Central,138,107.9,0
+2024-12-23,Apparel,Central,93,98.4,0
+2024-12-24,Apparel,Central,94,90.1,0
+2024-12-25,Apparel,Central,98,89.2,0
+2024-12-26,Apparel,Central,100,89.7,0
+2024-12-27,Apparel,Central,94,101.6,0
+2024-12-28,Apparel,Central,96,124.8,0
+2024-12-29,Apparel,Central,127,116.7,0
+2024-12-30,Apparel,Central,87,96.7,0
+2024-12-17,Apparel,East,270,270.5,0
+2024-12-18,Apparel,East,274,265.6,0
+2024-12-19,Apparel,East,254,270.8,0
+2024-12-20,Apparel,East,287,268.7,0
+2024-12-21,Apparel,East,342,329.7,0
+2024-12-22,Apparel,East,342,321.8,0
+2024-12-23,Apparel,East,281,268.9,0
+2024-12-24,Apparel,East,273,269.2,0
+2024-12-25,Apparel,East,267,266.8,0
+2024-12-26,Apparel,East,274,266.3,0
+2024-12-27,Apparel,East,286,265.1,0
+2024-12-28,Apparel,East,311,333.2,0
+2024-12-29,Apparel,East,324,328.9,0
+2024-12-30,Apparel,East,287,273.9,0
+2024-12-17,Apparel,North,120,106.3,0
+2024-12-18,Apparel,North,121,104.3,0
+2024-12-19,Apparel,North,97,102.8,0
+2024-12-20,Apparel,North,93,101.9,0
+2024-12-21,Apparel,North,109,133.3,0
+2024-12-22,Apparel,North,134,126.6,0
+2024-12-23,Apparel,North,93,103.4,0
+2024-12-24,Apparel,North,115,102.2,0
+2024-12-25,Apparel,North,105,102.8,0
+2024-12-26,Apparel,North,110,101.4,0
+2024-12-27,Apparel,North,114,103.9,0
+2024-12-28,Apparel,North,130,130.7,0
+2024-12-29,Apparel,North,139,137.1,0
+2024-12-30,Apparel,North,114,104.0,0
+2024-12-17,Apparel,South,166,168.8,0
+2024-12-18,Apparel,South,144,165.4,0
+2024-12-19,Apparel,South,159,167.9,0
+2024-12-20,Apparel,South,170,166.8,0
+2024-12-21,Apparel,South,200,198.0,0
+2024-12-22,Apparel,South,226,202.8,0
+2024-12-23,Apparel,South,132,171.9,0
+2024-12-24,Apparel,South,165,168.0,0
+2024-12-25,Apparel,South,173,165.0,0
+2024-12-26,Apparel,South,141,165.9,0
+2024-12-27,Apparel,South,141,168.6,0
+2024-12-28,Apparel,South,183,189.8,0
+2024-12-29,Apparel,South,182,202.2,0
+2024-12-30,Apparel,South,172,155.1,0
+2024-12-17,Apparel,West,97,102.2,0
+2024-12-18,Apparel,West,96,102.9,0
+2024-12-19,Apparel,West,97,101.6,0
+2024-12-20,Apparel,West,100,101.0,0
+2024-12-21,Apparel,West,115,131.6,0
+2024-12-22,Apparel,West,128,126.2,0
+2024-12-23,Apparel,West,119,100.2,0
+2024-12-24,Apparel,West,116,102.1,0
+2024-12-25,Apparel,West,90,103.2,0
+2024-12-26,Apparel,West,82,105.2,0
+2024-12-27,Apparel,West,99,103.0,0
+2024-12-28,Apparel,West,124,132.3,0
+2024-12-29,Apparel,West,122,128.6,0
+2024-12-30,Apparel,West,105,103.7,0
+2024-12-17,Beauty,Central,81,73.8,0
+2024-12-18,Beauty,Central,75,74.2,0
+2024-12-19,Beauty,Central,77,75.7,0
+2024-12-20,Beauty,Central,88,74.9,0
+2024-12-21,Beauty,Central,102,94.8,0
+2024-12-22,Beauty,Central,107,99.3,0
+2024-12-23,Beauty,Central,81,81.4,0
+2024-12-24,Beauty,Central,60,78.2,0
+2024-12-25,Beauty,Central,81,73.6,0
+2024-12-26,Beauty,Central,78,78.0,0
+2024-12-27,Beauty,Central,71,77.1,0
+2024-12-28,Beauty,Central,113,95.1,0
+2024-12-29,Beauty,Central,91,104.1,0
+2024-12-30,Beauty,Central,66,76.2,0
+2024-12-17,Beauty,East,237,208.2,0
+2024-12-18,Beauty,East,238,213.4,0
+2024-12-19,Beauty,East,238,223.3,0
+2024-12-20,Beauty,East,232,226.1,0
+2024-12-21,Beauty,East,259,259.2,0
+2024-12-22,Beauty,East,275,280.2,0
+2024-12-23,Beauty,East,211,212.9,0
+2024-12-24,Beauty,East,241,209.8,0
+2024-12-25,Beauty,East,239,225.2,0
+2024-12-26,Beauty,East,223,226.4,0
+2024-12-27,Beauty,East,212,220.3,0
+2024-12-28,Beauty,East,261,247.7,0
+2024-12-29,Beauty,East,261,278.5,0
+2024-12-30,Beauty,East,220,212.7,0
+2024-12-17,Beauty,North,104,87.7,0
+2024-12-18,Beauty,North,90,85.9,0
+2024-12-19,Beauty,North,89,85.5,0
+2024-12-20,Beauty,North,83,87.0,0
+2024-12-21,Beauty,North,104,110.2,0
+2024-12-22,Beauty,North,95,108.6,0
+2024-12-23,Beauty,North,71,87.5,0
+2024-12-24,Beauty,North,91,86.5,0
+2024-12-25,Beauty,North,97,85.2,0
+2024-12-26,Beauty,North,92,88.2,0
+2024-12-27,Beauty,North,85,88.9,0
+2024-12-28,Beauty,North,111,106.5,0
+2024-12-29,Beauty,North,115,107.7,0
+2024-12-30,Beauty,North,81,87.1,0
+2024-12-17,Beauty,South,117,130.6,0
+2024-12-18,Beauty,South,111,134.1,0
+2024-12-19,Beauty,South,119,128.9,0
+2024-12-20,Beauty,South,106,128.5,0
+2024-12-21,Beauty,South,180,157.5,0
+2024-12-22,Beauty,South,188,166.7,0
+2024-12-23,Beauty,South,130,140.8,0
+2024-12-24,Beauty,South,128,129.4,0
+2024-12-25,Beauty,South,134,136.6,0
+2024-12-26,Beauty,South,135,136.0,0
+2024-12-27,Beauty,South,113,141.1,0
+2024-12-28,Beauty,South,165,156.2,0
+2024-12-29,Beauty,South,172,161.2,0
+2024-12-30,Beauty,South,141,139.6,0
+2024-12-17,Beauty,West,84,84.4,0
+2024-12-18,Beauty,West,83,85.0,0
+2024-12-19,Beauty,West,84,85.1,0
+2024-12-20,Beauty,West,91,87.4,0
+2024-12-21,Beauty,West,107,105.8,0
+2024-12-22,Beauty,West,97,107.8,0
+2024-12-23,Beauty,West,82,84.7,0
+2024-12-24,Beauty,West,77,84.7,0
+2024-12-25,Beauty,West,94,84.7,0
+2024-12-26,Beauty,West,74,85.3,0
+2024-12-27,Beauty,West,79,85.3,0
+2024-12-28,Beauty,West,97,106.2,0
+2024-12-29,Beauty,West,103,104.6,0
+2024-12-30,Beauty,West,104,85.4,0
+2024-12-17,Electronics,Central,55,58.7,0
+2024-12-18,Electronics,Central,54,57.6,0
+2024-12-19,Electronics,Central,60,57.2,0
+2024-12-20,Electronics,Central,110,74.3,1
+2024-12-21,Electronics,Central,127,93.5,1
+2024-12-22,Electronics,Central,121,99.5,1
+2024-12-23,Electronics,Central,60,74.5,0
+2024-12-24,Electronics,Central,67,68.2,0
+2024-12-25,Electronics,Central,58,69.2,0
+2024-12-26,Electronics,Central,56,69.7,0
+2024-12-27,Electronics,Central,55,66.1,0
+2024-12-28,Electronics,Central,67,71.2,0
+2024-12-29,Electronics,Central,79,76.9,0
+2024-12-30,Electronics,Central,64,58.6,0
+2024-12-17,Electronics,East,180,170.3,0
+2024-12-18,Electronics,East,177,172.6,0
+2024-12-19,Electronics,East,169,172.4,0
+2024-12-20,Electronics,East,287,214.3,1
+2024-12-21,Electronics,East,381,252.4,1
+2024-12-22,Electronics,East,365,250.7,1
+2024-12-23,Electronics,East,179,232.6,0
+2024-12-24,Electronics,East,183,178.3,0
+2024-12-25,Electronics,East,177,178.9,0
+2024-12-26,Electronics,East,181,182.0,0
+2024-12-27,Electronics,East,149,189.5,0
+2024-12-28,Electronics,East,218,218.2,0
+2024-12-29,Electronics,East,200,216.0,0
+2024-12-30,Electronics,East,163,170.8,0
+2024-12-17,Electronics,North,75,69.9,0
+2024-12-18,Electronics,North,72,69.5,0
+2024-12-19,Electronics,North,79,70.4,0
+2024-12-20,Electronics,North,121,96.4,1
+2024-12-21,Electronics,North,157,112.7,1
+2024-12-22,Electronics,North,151,121.7,1
+2024-12-23,Electronics,North,72,108.8,0
+2024-12-24,Electronics,North,75,100.7,0
+2024-12-25,Electronics,North,62,101.1,0
+2024-12-26,Electronics,North,70,100.3,0
+2024-12-27,Electronics,North,60,95.8,0
+2024-12-28,Electronics,North,89,91.7,0
+2024-12-29,Electronics,North,96,98.5,0
+2024-12-30,Electronics,North,66,75.4,0
+2024-12-17,Electronics,South,109,103.0,0
+2024-12-18,Electronics,South,119,103.9,0
+2024-12-19,Electronics,South,96,101.2,0
+2024-12-20,Electronics,South,186,139.2,1
+2024-12-21,Electronics,South,227,172.9,1
+2024-12-22,Electronics,South,218,166.6,1
+2024-12-23,Electronics,South,96,128.6,0
+2024-12-24,Electronics,South,93,114.4,0
+2024-12-25,Electronics,South,95,113.1,0
+2024-12-26,Electronics,South,101,113.1,0
+2024-12-27,Electronics,South,99,114.9,0
+2024-12-28,Electronics,South,125,133.6,0
+2024-12-29,Electronics,South,144,137.0,0
+2024-12-30,Electronics,South,92,105.4,0
+2024-12-17,Electronics,West,59,66.5,0
+2024-12-18,Electronics,West,76,67.4,0
+2024-12-19,Electronics,West,72,66.1,0
+2024-12-20,Electronics,West,123,93.9,1
+2024-12-21,Electronics,West,141,102.4,1
+2024-12-22,Electronics,West,153,112.2,1
+2024-12-23,Electronics,West,74,80.3,0
+2024-12-24,Electronics,West,71,78.3,0
+2024-12-25,Electronics,West,66,97.5,0
+2024-12-26,Electronics,West,73,79.0,0
+2024-12-27,Electronics,West,66,86.5,0
+2024-12-28,Electronics,West,75,94.9,0
+2024-12-29,Electronics,West,100,94.5,0
+2024-12-30,Electronics,West,80,75.2,0
+2024-12-17,Home & Kitchen,Central,44,45.6,0
+2024-12-18,Home & Kitchen,Central,62,46.7,0
+2024-12-19,Home & Kitchen,Central,50,48.7,0
+2024-12-20,Home & Kitchen,Central,36,49.4,0
+2024-12-21,Home & Kitchen,Central,58,59.6,0
+2024-12-22,Home & Kitchen,Central,54,60.6,0
+2024-12-23,Home & Kitchen,Central,47,48.1,0
+2024-12-24,Home & Kitchen,Central,39,46.5,0
+2024-12-25,Home & Kitchen,Central,44,45.6,0
+2024-12-26,Home & Kitchen,Central,34,44.4,0
+2024-12-27,Home & Kitchen,Central,46,44.8,0
+2024-12-28,Home & Kitchen,Central,49,59.9,0
+2024-12-29,Home & Kitchen,Central,56,58.4,0
+2024-12-30,Home & Kitchen,Central,64,42.9,0
+2024-12-17,Home & Kitchen,East,145,127.1,0
+2024-12-18,Home & Kitchen,East,144,134.4,0
+2024-12-19,Home & Kitchen,East,131,133.5,0
+2024-12-20,Home & Kitchen,East,138,133.5,0
+2024-12-21,Home & Kitchen,East,157,167.2,0
+2024-12-22,Home & Kitchen,East,167,167.9,0
+2024-12-23,Home & Kitchen,East,118,138.0,0
+2024-12-24,Home & Kitchen,East,122,128.8,0
+2024-12-25,Home & Kitchen,East,130,130.5,0
+2024-12-26,Home & Kitchen,East,132,131.4,0
+2024-12-27,Home & Kitchen,East,136,132.1,0
+2024-12-28,Home & Kitchen,East,156,163.2,0
+2024-12-29,Home & Kitchen,East,180,163.2,0
+2024-12-30,Home & Kitchen,East,130,138.2,0
+2024-12-17,Home & Kitchen,North,54,54.2,0
+2024-12-18,Home & Kitchen,North,57,54.4,0
+2024-12-19,Home & Kitchen,North,54,54.4,0
+2024-12-20,Home & Kitchen,North,57,54.4,0
+2024-12-21,Home & Kitchen,North,72,69.7,0
+2024-12-22,Home & Kitchen,North,72,68.2,0
+2024-12-23,Home & Kitchen,North,50,53.4,0
+2024-12-24,Home & Kitchen,North,52,53.7,0
+2024-12-25,Home & Kitchen,North,49,53.6,0
+2024-12-26,Home & Kitchen,North,47,54.0,0
+2024-12-27,Home & Kitchen,North,54,53.5,0
+2024-12-28,Home & Kitchen,North,62,69.0,0
+2024-12-29,Home & Kitchen,North,59,64.2,0
+2024-12-30,Home & Kitchen,North,62,50.8,0
+2024-12-17,Home & Kitchen,South,65,83.4,0
+2024-12-18,Home & Kitchen,South,79,82.7,0
+2024-12-19,Home & Kitchen,South,72,84.1,0
+2024-12-20,Home & Kitchen,South,83,83.1,0
+2024-12-21,Home & Kitchen,South,88,96.4,0
+2024-12-22,Home & Kitchen,South,104,99.8,0
+2024-12-23,Home & Kitchen,South,79,82.6,0
+2024-12-24,Home & Kitchen,South,78,79.2,0
+2024-12-25,Home & Kitchen,South,85,82.6,0
+2024-12-26,Home & Kitchen,South,74,82.4,0
+2024-12-27,Home & Kitchen,South,77,83.2,0
+2024-12-28,Home & Kitchen,South,101,96.9,0
+2024-12-29,Home & Kitchen,South,110,103.1,0
+2024-12-30,Home & Kitchen,South,76,82.2,0
+2024-12-17,Home & Kitchen,West,43,53.2,0
+2024-12-18,Home & Kitchen,West,47,51.9,0
+2024-12-19,Home & Kitchen,West,59,52.5,0
+2024-12-20,Home & Kitchen,West,39,53.8,0
+2024-12-21,Home & Kitchen,West,69,60.9,0
+2024-12-22,Home & Kitchen,West,63,63.3,0
+2024-12-23,Home & Kitchen,West,50,51.3,0
+2024-12-24,Home & Kitchen,West,49,52.3,0
+2024-12-25,Home & Kitchen,West,50,52.1,0
+2024-12-26,Home & Kitchen,West,52,52.1,0
+2024-12-27,Home & Kitchen,West,49,53.8,0
+2024-12-28,Home & Kitchen,West,74,66.1,0
+2024-12-29,Home & Kitchen,West,79,65.8,0
+2024-12-30,Home & Kitchen,West,54,53.2,0

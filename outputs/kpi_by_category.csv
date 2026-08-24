@@ -1,0 +1,5 @@
+category,units_ordered,units_fulfilled,units_returned,avg_fulfillment_days,fulfillment_rate_pct,return_rate_pct
+Apparel,200017,197117,11772,2.2508342230239666,98.55,5.97
+Beauty,163973,161638,5634,2.239223971483737,98.58,3.49
+Electronics,136076,133908,4762,2.2675037644932994,98.41,3.56
+Home & Kitchen,101769,100080,3441,2.2849076320939337,98.34,3.44

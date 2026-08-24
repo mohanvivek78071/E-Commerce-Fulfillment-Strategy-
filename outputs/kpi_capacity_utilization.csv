@@ -1,0 +1,6 @@
+region,warehouse_id,daily_capacity_units,storage_capacity_units,avg_daily_units_fulfilled,avg_utilization_pct,peak_daily_units_fulfilled,peak_utilization_pct
+North,WH-NOR,1889,51938,239.55068493150685,12.68,443,23.45
+South,WH-SOU,1579,66144,358.35616438356163,22.7,734,46.49
+East,WH-EAS,2156,75506,592.8849315068493,27.5,1125,52.18
+West,WH-WES,2491,80770,230.07123287671232,9.24,427,17.14
+Central,WH-CEN,2391,43913,203.0904109589041,8.49,404,16.9

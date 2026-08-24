@@ -1,0 +1,6 @@
+region,warehouse_id,daily_capacity_units,storage_capacity_units
+North,WH-NOR,1889,51938
+South,WH-SOU,1579,66144
+East,WH-EAS,2156,75506
+West,WH-WES,2491,80770
+Central,WH-CEN,2391,43913

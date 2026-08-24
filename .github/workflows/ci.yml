@@ -1,0 +1,32 @@
+name: pipeline-check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  run-pipeline:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Generate dataset
+        run: python data/generate_data.py
+
+      - name: Run KPI analysis
+        run: python src/kpi_analysis.py
+
+      - name: Run demand forecasting
+        run: python src/demand_forecasting.py
+
+      - name: Run risk indicators
+        run: python src/risk_indicators.py
